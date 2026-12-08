@@ -9,6 +9,15 @@ Método para transformar uma gravação bruta de uma pessoa falando para a câme
 
 Foi feito com Claude Code, HyperFrames (HTML + GSAP), ffmpeg, whisper.cpp, Python com numpy, a biblioteca da Epidemic Sound pelo servidor MCP dela e o isolador de voz da ElevenLabs. `referencias/pilha.md` explica cada ferramenta, os comandos e como registrar o MCP da trilha. Dá para trocar qualquer uma por equivalente.
 
+## O método, antes de tudo
+
+Este trabalho é iterativo e depende de quem assiste. Você monta, o autor assiste ao preview e comenta o que está ruim, você corrige e **pede para ele assistir de novo**, quantas vezes for preciso. A expectativa de qualidade do autor é difícil de pôr em palavras; ela aparece nos comentários dele, rodada após rodada.
+
+- Leia `referencias/metodo.md` antes de começar: o ciclo, as rodadas por camada e como transformar comentário em regra.
+- Na primeira entrega, passe ao autor `referencias/guia-de-revisao.md`: a lista de problemas a procurar e como comentar.
+- Em toda entrega, diga o que mudou, quais minutos ele deve olhar e o que procurar neles.
+- Guarde cada rodada no `revisoes.md` do projeto.
+
 ## Princípios
 
 1. **O ouvido e o olho do autor decidem.** Você mede e confere em quadros parados, mas não assiste nem ouve. Diga isso em toda entrega e nunca escreva "ficou bom".
@@ -50,7 +59,7 @@ Rode o verificador de novo depois de cada instalação e só entre na etapa quan
 | 5. Animar | Um bloco por trecho, sincronizado por palavra | `referencias/animacoes.md` |
 | 6. Trilha | Escolher, editar na duração, casar viradas com a fala, nivelar | `referencias/trilha.md` |
 | 7. Conferir | Rodar as conferências antes de cada entrega | `referencias/conferencias.md` |
-| 8. Revisar | Aplicar a lista do autor e responder ponto a ponto | `referencias/revisao.md` |
+| 8. Revisar | Ciclo assistir, comentar, corrigir, reassistir, até o autor aprovar | `referencias/metodo.md`, `referencias/revisao.md` |
 
 Leia a referência da etapa antes de começar a etapa. Antes de qualquer entrega, rode `referencias/conferencias.md` inteira.
 
@@ -60,6 +69,7 @@ Leia a referência da etapa antes de começar a etapa. Antes de qualquer entrega
 - `ferramentas/conferir_sincronia.py`: confere se imagem e som de cada arquivo cortado têm a mesma duração e a contagem de quadros certa.
 - `ferramentas/auditar_cues.py`: acha marcas de animação que apontam para um trecho do bruto que saiu do corte.
 - `ferramentas/nivelar_trilha.py`: abaixa a trilha só onde há fala, até um limite em dB abaixo da voz.
+- `ferramentas/reforco_celular.sh`: reforço conservador da trilha para alto-falante de celular, com medição antes e depois.
 - `ferramentas/opcoes_de_cor.sh`: monta uma prancha com várias opções de cor sobre o mesmo quadro.
 
 ## Como entregar cada rodada
@@ -67,4 +77,5 @@ Leia a referência da etapa antes de começar a etapa. Antes de qualquer entrega
 - Uma tabela com cada ponto pedido e o estado: feito, feito de outro jeito (e por quê), não feito.
 - O que você conferiu e como (quadros, medições), e o que não conferiu.
 - As decisões que dependem do autor, com sua recomendação.
+- **Os minutos que ele deve reassistir**, com os tempos novos, e o que procurar em cada um.
 - Caminhos completos dos arquivos.

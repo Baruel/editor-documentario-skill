@@ -33,6 +33,7 @@ Rode todas. Cada uma existe porque o defeito chegou ao autor pelo menos uma vez.
 - [ ] Golpe final de cada faixa a menos de 0,3 s da palavra alvo.
 - [ ] Diferença voz e música medida trecho a trecho, sem trecho com menos de 12 dB durante fala.
 - [ ] Música presente em todas as partes, salvo silêncios decididos.
+- [ ] Nível da trilha medido também só acima de 300 Hz (o que o celular toca).
 
 ## Ao relatar
 
