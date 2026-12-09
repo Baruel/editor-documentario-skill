@@ -94,6 +94,17 @@ Cuidados:
 - É mudança de timbre, portanto é gosto. **Gere um áudio de teste antes de aplicar no vídeo**: o mesmo trecho com a voz, primeiro como está e depois com o reforço, e um trecho só de trilha. Peça para ouvir no alto-falante do celular e no fone. Só aplique com o sim dele.
 - Se o autor pedir "mais grave no celular" depois disso, o próximo passo não é mais realce: é medir e nivelar a trilha contra a voz usando só a faixa acima de 300 Hz.
 
-## 9. Créditos
+## 9. Vídeo curto vertical (Reels, Shorts, anúncio): som de abertura
+
+Vídeo curto vertical começa, quase sempre, com um som de impacto no primeiro quadro. Quem rola o feed decide em menos de um segundo, e um ataque sonoro junto com a primeira imagem segura a atenção. A exceção é o vídeo que abre de propósito em silêncio ou em tom íntimo; na dúvida, ponha o som e pergunte ao autor.
+
+- **No quadro zero**, não depois da primeira palavra.
+- **Precisa soar no celular.** Batida grave pura some no alto-falante: duas batidas de biblioteca testadas tinham 40 a 50 dB a menos acima de 300 Hz do que no total. Meça cada candidata nessa faixa e prefira som com corpo metálico ou estalo (bigorna, pancada, vidro). Entre quatro impactos medidos, o escolhido foi o de ataque imediato e maior energia acima de 300 Hz.
+- **Curto.** Apare em 1,5 a 2 s com fade longo a partir de 0,25 s, para a cauda não cobrir a primeira frase.
+- **Nível:** nos primeiros 0,3 s, no volume da voz; depois, pelo menos 15 dB abaixo dela. Se a fala começa antes de 0,3 s, confira com o autor se a batida atropela a primeira palavra.
+- **De biblioteca licenciada**, com crédito, como a trilha. A trilha entra junto, por baixo.
+- É gosto: diga ao autor qual som escolheu e por quê, e troque se ele pedir.
+
+## 10. Créditos
 
 Guarde num arquivo a lista de faixas, artistas e identificadores na biblioteca. É o que entra na descrição do vídeo e o que prova a licença.

@@ -53,6 +53,27 @@ Quando dois trechos são fala contínua no bruto, emende no mesmo ponto (o fim d
 - **Antes de confiar numa pausa calculada, meça o volume do trecho no áudio.** Um filtro de pausas baseado em alinhamento de texto já cortou fala de verdade em 13 pontos de um mesmo vídeo.
 - Pausa pedida pelo autor ("faltou um respiro antes de 'ou seja'"): insira tempo na linha do tempo, não silêncio digital. Preencha com o som ambiente real da sala, tirado de um trecho silencioso longo do bruto, cruzado 60 ms dos dois lados. Nunca repita um pedaço curto em laço: vira um pulso audível. A pausa vai logo depois da palavra anterior e antes da tomada de ar.
 
+## 6b. Micro cortes de ritmo, e animação por cima
+
+Preferência do autor, pedida em quatro rodadas seguidas num vídeo curto e depois dita como regra: **onde a fala depende de muitos cortes, a tela pode ser animação, e os micro cortes entram para resolver o problema e garantir fluidez e velocidade narrativa.**
+
+O que é um micro corte: tirar a pausa que sobra dentro de uma frase ou entre uma fala e a seguinte, sem tirar palavra. Serve para a fala que saiu hesitante, com respiros de quem lê ou pensa.
+
+Como fazer:
+
+1. **Meça antes de cortar.** Envelope do áudio tratado em janelas de 20 ms; liste todo silêncio (abaixo de cerca de -45 dB) de 0,08 s ou mais dentro de cada trecho, com início, fim e duração. O autor aponta o lugar por segundo do preview ("entre 12 e 17 segundos"); converta para o tempo normal e para o segundo do bruto antes de procurar.
+2. **O que cortar.** Pausa de 0,15 s ou mais dentro da frase cai para 0,06 a 0,10 s. Nas bordas, cada fala entra cerca de 0,06 s antes da primeira palavra e sai 0,06 s depois da última. Em geral o silêncio maior está nas bordas (até 0,4 s de espera antes de cada fala), não dentro da frase.
+3. **O que não cortar.** Pausa dramática (antes de "uma a uma", antes da resposta a uma pergunta) e pausa que a animação precisa (a revelação segurando na tela). Deixe-as de propósito e diga ao autor quais ficaram e por quê. Não crie pedaços menores que uns 6 quadros: tirar a pausa de 0,1 s depois de uma palavra de uma sílaba deixa um trecho de 3 ou 4 quadros, que aparece como tremor.
+4. **Se a palavra é o problema, corte a palavra.** Quando o autor diz que uma palavra está "muito marcada" e supõe um silêncio longo, meça: muitas vezes o silêncio é curto e o peso vem da palavra arrastada. Se a frase continua correta sem ela, tire a palavra inteira.
+5. **Som.** Cada emenda cai em silêncio, com fade de 12 ms dos dois lados. Depois, meça o salto entre amostras vizinhas em cada emenda (não pode haver estalo) e liste as pausas que restaram, para confirmar que só sobraram as decididas.
+6. **Imagem: é aqui que entra a animação.** Cada micro corte com a pessoa em quadro é um pulo de 3 a 10 quadros. Um ou dois passam; quatro numa frase trepidam. Então:
+   - trecho que precisa de muitos micro cortes vai **com animação em tela cheia por cima** (ver `animacoes.md`): aí o corte é só de som e não aparece. As marcas da animação ficam presas ao segundo do bruto de cada palavra, então acompanham o corte sozinhas;
+   - se a pessoa precisa ficar em quadro, mantenha **o mesmo enquadramento** ao longo da frase (não alterne aberto e fechado a cada micro corte, senão pisca zoom a cada meio segundo) e confira o primeiro quadro depois de cada emenda: olhos abertos, na câmera;
+   - numa emenda única e maior (uma palavra retirada), feche a câmera uns 7% exatamente na emenda e segure até o fim do take.
+7. **Depois.** Um micro corte muda a duração de tudo que vem depois: recalcule as janelas das animações, confira marcas órfãs (um efeito sonoro ancorado dentro da pausa que saiu), refaça a trilha (as viradas são achadas pela palavra, não por tempo fixo) e confira que imagem e som do arquivo cortado têm a mesma duração.
+
+Ao entregar, dê a tabela "onde, antes, agora" de cada pausa, o quanto o trecho encurtou e o que o autor deve ouvir: se o ritmo melhorou ou se ficou apertado demais. Cada pausa é um número; ele pode pedir de volta.
+
 ## 7. O quadro em cada corte
 
 O som manda no ponto de corte, mas olhe o quadro:

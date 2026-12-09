@@ -34,6 +34,11 @@ Rode todas. Cada uma existe porque o defeito chegou ao autor pelo menos uma vez.
 - [ ] Diferença voz e música medida trecho a trecho, sem trecho com menos de 12 dB durante fala.
 - [ ] Música presente em todas as partes, salvo silêncios decididos.
 - [ ] Nível da trilha medido também só acima de 300 Hz (o que o celular toca).
+- [ ] Vídeo curto vertical: som de impacto no primeiro quadro, audível acima de 300 Hz, salvo abertura silenciosa decidida.
+
+## Depois de exportar
+
+- Meça o volume e o pico do mp4 e olhe `audioLoweredDb` no `.meta.json` do export (veja `qualidade.md`, "Volume do arquivo exportado"). Master de áudio na página sempre em WAV.
 
 ## Ao relatar
 

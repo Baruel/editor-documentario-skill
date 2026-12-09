@@ -74,4 +74,4 @@ Problemas que já apareceram em vídeos feitos com este método. Use como lista 
 
 ## Depois de exportar
 
-Assista ao arquivo exportado inteiro, na tela em que as pessoas vão ver (celular e computador). Resolução baixa e lábio fora de sincronia já apareceram só no arquivo final, com o preview aparentemente certo.
+Assista ao arquivo exportado inteiro, na tela em que as pessoas vão ver (celular e computador). Resolução baixa e lábio fora de sincronia já apareceram só no arquivo final, com o preview aparentemente certo. O volume também: já saiu 6,6 dB mais baixo que no preview. Peça para medir o arquivo exportado.

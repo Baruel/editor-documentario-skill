@@ -26,7 +26,7 @@ Este trabalho é iterativo e depende de quem assiste. Você monta, o autor assis
 4. **Uma ideia por vez na tela**, a que está sendo dita agora. A animação segura no que foi dito e não corre para o próximo assunto.
 5. **Opções antes de aplicar em tudo.** Cor, trilha e enquadramento são gosto: mostre de 3 a 6 opções sobre o mesmo quadro ou trecho e aplique só a escolhida.
 6. **Versão nova é arquivo novo.** Congele o que foi entregue antes de mexer.
-7. **Render só quando pedirem.** Entre revisões, remonte e deixe o preview no ar.
+7. **Render só quando pedirem.** Entre revisões, remonte e deixe o preview no ar. Depois de cada export, meça o volume do mp4 (`referencias/qualidade.md`, "Volume do arquivo exportado").
 
 ## Preparo, conforme o uso
 
@@ -54,10 +54,11 @@ Rode o verificador de novo depois de cada instalação e só entre na etapa quan
 |---|---|---|
 | 1. Ler o bruto | Achar as ilhas de fala, transcrever cada uma, marcar takes | `referencias/cortes.md` |
 | 2. Cortar | Montar cada cena com ilhas inteiras, na última versão dita | `referencias/cortes.md` |
+| 2b. Ritmo | Micro cortes nas pausas; onde são muitos, animação por cima | `referencias/cortes.md` (6b) |
 | 3. Imagem e som base | Converter cor, tratar a voz uma vez, guardar em cache | `referencias/qualidade.md` |
 | 4. Estrutura | Decidir onde é rosto, onde é animação, onde entram capas | `referencias/transicoes.md` |
 | 5. Animar | Um bloco por trecho, sincronizado por palavra | `referencias/animacoes.md` |
-| 6. Trilha | Escolher, editar na duração, casar viradas com a fala, nivelar | `referencias/trilha.md` |
+| 6. Trilha | Escolher, editar na duração, casar viradas com a fala, nivelar; em vídeo curto vertical, som de impacto no primeiro quadro | `referencias/trilha.md` |
 | 7. Conferir | Rodar as conferências antes de cada entrega | `referencias/conferencias.md` |
 | 8. Revisar | Ciclo assistir, comentar, corrigir, reassistir, até o autor aprovar | `referencias/metodo.md`, `referencias/revisao.md` |
 

@@ -10,6 +10,11 @@ Decida trecho a trecho o que ocupa a tela:
 
 Um trecho curto de animação complexa espremido entre dois trechos de rosto é pior que deixar o rosto. Ou a animação tem tempo para ser lida, ou não entra.
 
+Dois casos em que o trecho vai para animação mesmo sendo fala de rosto:
+
+- **A fala depende de muitos cortes.** Onde o ritmo pede vários micro cortes numa mesma frase, a pessoa em quadro trepida. Ponha animação por cima e faça os micro cortes só no som (ver `cortes.md`, seção 6b). É preferência declarada do autor.
+- **A pessoa lê o roteiro.** Se ela fala olhando para baixo da lente, sobretudo no começo de cada take, o defeito aparece mais do que qualquer corte. Meça o olhar por take antes de decidir onde ela fica em quadro; trecho com pouco olhar direto vai com animação.
+
 ## A regra do quadro vazado
 
 É o defeito mais frequente e o mais visível: por um instante aparece o quadro do take errado.
